@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ogotit — Case study · Yahya E</title>
+  <meta name="description" content="Ogotit (O Got It): a free, worldwide lost & found built on search, private verification questions and a safe human return. Designed and built end to end by Yahya E." />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Yahya E" />
+  <meta property="og:title" content="Ogotit — Case study · Yahya E" />
+  <meta property="og:description" content="Ogotit (O Got It): a free, worldwide lost & found built on search, private verification questions and a safe human return. Designed and built end to end by Yahya E." />
+  <meta property="og:image" content="assets/og/ogotit.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,300..600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=5" />
+</head>
+<body>
+  <div class="cursor" aria-hidden="true"><span class="cursor__label">View</span></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="grid-overlay" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+
+  <header class="nav" data-spec="Nav · sticky · blur(14px)">
+    <a href="index.html" class="brand" aria-label="Yahya E, home">
+      <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="11" fill="currentColor"/><path d="M11 11l7 10v8M25 11l-7 10" stroke="var(--paper)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="29.5" cy="27.5" r="3" fill="var(--accent)"/></svg>
+      <span class="brand__name">Yahya E</span>
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="index.html#work" class="is-active">Work</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#experience">Experience</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <div class="nav__tools">
+      <button class="chip" id="inspectBtn" aria-pressed="false" title="Toggle inspect mode (I)"><span class="chip__dot"></span>Inspect</button>
+      <button class="icon-btn" id="themeBtn" aria-label="Toggle dark mode" title="Toggle theme (T)"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9A7 7 0 0 1 12 3z" fill="currentColor"/></svg></button>
+      <button class="icon-btn" id="cmdBtn" aria-label="Open quick menu" title="Quick menu (Ctrl K)"><kbd>⌘K</kbd></button>
+    </div>
+  </header>
+
+  <main class="case case--ogotit">
+    <div class="case__wrap">
+      <a class="back" href="index.html#work">← All work</a>
+
+      <section class="case__hero">
+        <span class="eyebrow mono reveal">Case study · Personal product · 2026</span>
+        <h1 class="reveal" data-spec="H1 · Inter Tight 800 · 15vw">Ogotit<span>.</span></h1>
+        <p class="case__lede reveal">Lost it? <em>Someone found it.</em> A free lost &amp; found for the whole world.</p>
+        <dl class="case__meta reveal">
+          <div><dt>Role</dt><dd>Founder — product, brand, UX/UI &amp; full-stack build</dd></div>
+          <div><dt>Type</dt><dd>Consumer web app · Worldwide</dd></div>
+          <div><dt>Users</dt><dd>Finders, owners &amp; custody desks</dd></div>
+          <div><dt>Built with</dt><dd>React 19, TypeScript, Tailwind, Express, Supabase</dd></div>
+          <div><dt>Status</dt><dd><a href="https://ogotit.com" target="_blank" rel="noopener">Live · ogotit.com ↗</a></dd></div>
+        </dl>
+        <div class="case__actions reveal">
+          <a class="btn btn--brand" href="https://ogotit.com" target="_blank" rel="noopener" data-magnetic>Visit ogotit.com ↗</a>
+          <a class="btn btn--ghost" href="https://ogotit.com/how-it-works" target="_blank" rel="noopener" data-magnetic>How it works ↗</a>
+        </div>
+      </section>
+
+      <figure class="frame cover reveal" data-spec="Cover · live site capture">
+        <div class="frame__bar"><i></i><i></i><i></i><span class="frame__url">ogotit.com</span></div>
+        <img src="assets/ogotit/home.webp" alt="Ogotit home page with the smiling O logo and a search bar" />
+      </figure>
+
+      <section class="block">
+        <div class="block__label reveal"><span class="eyebrow mono">01</span><b>The problem</b></div>
+        <div class="block__body">
+          <h2 class="reveal">Good people find things. <em>They just can't return them safely.</em></h2>
+          <p class="reveal">Found wallets, phones, keys and ID cards end up at metro desks, police kiosks and college offices — scattered, offline and impossible to search. The owner doesn't know where to look.</p>
+          <p class="reveal">And a finder who wants to help has two fears: <strong>sharing their phone number with strangers</strong>, and <strong>giving the item to the wrong person</strong>.</p>
+          <p class="quote reveal">The real design problem wasn't search. It was trust, in both directions.</p>
+        </div>
+      </section>
+
+      <!-- Brand -->
+      <section class="block">
+        <div class="block__label reveal"><span class="eyebrow mono">02</span><b>Name &amp; brand</b></div>
+        <div class="block__body">
+          <h2 class="reveal">"Oh, got it!" — <em>the moment of relief.</em></h2>
+          <p class="reveal">The name is the exact words you say when your lost thing turns up. I turned the <strong>O into a face</strong>: in the animated logo it looks left, looks right — searching — then breaks into a smile when it finds it. The whole product story in six seconds.</p>
+          <div class="logo-stage reveal" data-spec="Animated SVG · CSS keyframes, 6s loop">
+            <img src="assets/ogotit/ogotit-animated.svg" alt="Animated Ogotit logo: the O face looks around, then smiles" />
+          </div>
+          <div class="swatches reveal">
+            <span style="--c:#96500A"><b>Amber</b>#96500A · warmth, action</span>
+            <span style="--c:#1E5A3C"><b>Forest</b>#1E5A3C · trust, safety</span>
+            <span style="--c:#F3F1EC"><b>Paper</b>#F3F1EC · calm, civic</span>
+            <span style="--c:#1A1A1A"><b>Ink</b>#1A1A1A · clarity</span>
+          </div>
+          <p class="reveal">A friendly serif and warm paper tones make it feel like a public service people can trust — not another cold tech startup.</p>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block__label reveal"><span class="eyebrow mono">03</span><b>My role</b></div>
+        <div class="block__body">
+          <h2 class="reveal">Designed it, <em>then built all of it.</em></h2>
+          <p class="reveal">Ogotit is my own product. I did the research, naming, logo and brand, the flows and UI — then built the whole thing: the React front end, an Express API, a Supabase database with row-level security, email sign-in, maps and deployment on Vercel.</p>
+          <div class="stackline reveal"><span>Product strategy</span><span>Naming &amp; logo</span><span>Trust &amp; safety UX</span><span>UI design</span><span>React 19</span><span>TypeScript</span><span>Tailwind v4</span><span>Leaflet / OpenStreetMap</span><span>Express</span><span>Supabase + RLS</span><span>Vercel</span></div>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block__label reveal"><span class="eyebrow mono">04</span><b>The flow</b></div>
+        <div class="block__body">
+          <h2 class="reveal">Three steps <em>either way.</em></h2>
+          <div class="flow reveal"><span>Post it</span><i>→</i><span>Lock it with a question</span><i>→</i><span>Approve &amp; return</span></div>
+          <div class="cards cards--2">
+            <article class="reveal"><span class="mono">Finder</span><h4>Wants to help, safely</h4><p>Posts the item with a photo and place, keeps their contact private and chooses who gets it back.</p></article>
+            <article class="reveal"><span class="mono">Owner</span><h4>Wants it back, fast</h4><p>Searches by what, where and when — then proves it's theirs with an answer only they know.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <div class="shots">
+        <figure class="shot reveal">
+          <div class="frame"><div class="frame__bar"><i></i><i></i><i></i><span class="frame__url">ogotit.com/how-it-works</span></div><img src="assets/ogotit/how.webp" alt="Ogotit how it works page: Post it, Lock it with a question, Approve and return" loading="lazy" /></div>
+          <figcaption><b>Explained in one screen</b><span>Two tabs — "I found something" and "I lost something" — each with just three steps. The safety promises sit right under them, in plain words.</span></figcaption>
+        </figure>
+        <figure class="shot reveal">
+          <div class="frame"><div class="frame__bar"><i></i><i></i><i></i><span class="frame__url">ogotit.com/search?view=map</span></div><img src="assets/ogotit/map.webp" alt="Ogotit map view with soft pastel pins for each category" loading="lazy" /></div>
+          <figcaption><b>Search by place</b><span>Switch from list to map. Soft pastel pins per category — keys, bags, jewellery — with the tip placed exactly where the item was found.</span></figcaption>
+        </figure>
+      </div>
+
+      <section class="block">
+        <div class="block__label reveal"><span class="eyebrow mono">05</span><b>Key decisions</b></div>
+        <div class="block__body">
+          <h2 class="reveal">Designing for <em>trust &amp; safety.</em></h2>
+          <ol class="decisions">
+            <li class="reveal"><div><h4>Prove it with a question, not a photo</h4><p>The finder locks the item with a question only the owner would know — "What's the keychain?" The answer is never public, and the finder compares answers side by side before approving.</p></div></li>
+            <li class="reveal"><div><h4>Contact details only after approval</h4><p>Your email is never shown. The finder's phone appears only to the owner they approved, inside the app — never in search, never in an email.</p></div></li>
+            <li class="reveal"><div><h4>No account, no password</h4><p>Everything happens through email: a one-time link signs you in. Posts and claims go live only after the email is confirmed, which quietly stops spam and fake claims.</p></div></li>
+            <li class="reveal"><div><h4>Fair by design</h4><p>Only one claim can win, attempts are limited, and you can't claim your own post. Location data is stripped from photos before upload.</p></div></li>
+            <li class="reveal"><div><h4>Desks as partners</h4><p>Finders can keep the item or hand it to a desk — a metro station, police kiosk or campus office — and say which one. Institutions get their own entry point.</p></div></li>
+          </ol>
+        </div>
+      </section>
+
+      <div class="shots shots--pair">
+        <figure class="shot reveal">
+          <div class="frame"><img src="assets/ogotit/search.webp" alt="Ogotit search results with category filters, radius, date and sort" loading="lazy" /></div>
+          <figcaption><b>Search &amp; filters</b><span>Category, radius, date and sort — all kept in the URL, so results can be shared and the back button works.</span></figcaption>
+        </figure>
+        <figure class="shot reveal">
+          <div class="frame"><img src="assets/ogotit/about.webp" alt="Ogotit Our Ambition page: Every lost thing holds a quiet prayer" loading="lazy" /></div>
+          <figcaption><b>Our Ambition</b><span>The heart of the brand: making honesty a daily habit, and celebrating the people who return things.</span></figcaption>
+        </figure>
+      </div>
+
+      <section class="block">
+        <div class="block__label reveal"><span class="eyebrow mono">06</span><b>Mobile first</b></div>
+        <div class="block__body mobile-row">
+          <div class="phone reveal" data-spec="Mobile · 390pt"><img src="assets/ogotit/mobile.webp" alt="Ogotit home page on a phone" loading="lazy" /></div>
+          <div class="mobile-row__copy">
+            <h2 class="reveal">Built for the moment <em>you're standing there,</em> holding someone's wallet.</h2>
+            <p class="reveal">Most people find things on the street, not at a desk. Search stacks into one thumb-friendly card, popular items are one tap away, and "Report Found" is always in reach.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block__label reveal"><span class="eyebrow mono">07</span><b>Outcome</b></div>
+        <div class="block__body">
+          <h2 class="reveal">Live, and <em>already reuniting people.</em></h2>
+          <p class="reveal">Ogotit runs at <a href="https://ogotit.com" target="_blank" rel="noopener"><strong>ogotit.com</strong></a> with the full journey working end to end — post, search, claim, verify, approve and return — and real items have already gone back to their owners.</p>
+          <p class="reveal">Building it myself changed how I design: every privacy promise on screen had to be <strong>true in the database too</strong>.</p>
+        </div>
+      </section>
+
+      <a class="next" href="oathur.html" data-cursor="Next">
+        <span class="eyebrow mono">Next case study</span>
+        <b>Oathur <i>→</i></b>
+      </a>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <span class="mono">© <span id="year"></span> Yahya E — Designed in Figma, built by hand with HTML/CSS/JS.</span>
+    <span class="mono footer__hint">Press <kbd>I</kbd> to inspect · <kbd>T</kbd> theme · <kbd>Ctrl K</kbd> menu</span>
+  </footer>
+
+  <div class="cmd" id="cmd" role="dialog" aria-modal="true" aria-label="Quick menu" hidden>
+    <div class="cmd__panel"><input class="cmd__input" id="cmdInput" placeholder="Jump to…" autocomplete="off" /><ul class="cmd__list" id="cmdList"></ul></div>
+  </div>
+  <div class="toast mono" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js?v=4"></script>
+</body>
+</html>

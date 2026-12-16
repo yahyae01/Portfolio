@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OnlineCheckWriter — Case study · Yahya E</title>
+  <meta name="description" content="Redesign of OnlineCheckWriter, a US B2B payments platform: research, personas, journey map, information architecture and a full design system by Yahya E." />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Yahya E" />
+  <meta property="og:title" content="OnlineCheckWriter — Case study · Yahya E" />
+  <meta property="og:description" content="Redesign of OnlineCheckWriter, a US B2B payments platform: research, personas, journey map, information architecture and a full design system by Yahya E." />
+  <meta property="og:image" content="assets/og/onlinecheckwriter.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,300..600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=5" />
+</head>
+<body>
+  <div class="cursor" aria-hidden="true"><span class="cursor__label">View</span></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="grid-overlay" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+
+  <header class="nav" data-spec="Nav · sticky · blur(14px)">
+    <a href="index.html" class="brand" aria-label="Yahya E, home">
+      <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="11" fill="currentColor"/><path d="M11 11l7 10v8M25 11l-7 10" stroke="var(--paper)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="29.5" cy="27.5" r="3" fill="var(--accent)"/></svg>
+      <span class="brand__name">Yahya E</span>
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="index.html#work" class="is-active">Work</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#experience">Experience</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <div class="nav__tools">
+      <button class="chip" id="inspectBtn" aria-pressed="false" title="Toggle inspect mode (I)"><span class="chip__dot"></span>Inspect</button>
+      <button class="icon-btn" id="themeBtn" aria-label="Toggle dark mode" title="Toggle theme (T)"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9A7 7 0 0 1 12 3z" fill="currentColor"/></svg></button>
+      <button class="icon-btn" id="cmdBtn" aria-label="Open quick menu" title="Quick menu (Ctrl K)"><kbd>⌘K</kbd></button>
+    </div>
+  </header>
+
+  <main class="case case--ocw">
+    <div class="case__wrap">
+
+      <a class="back" href="index.html#work">← All work</a>
+      <section class="case__hero">
+        <span class="eyebrow mono reveal">Case study · Zil Money · 2023</span>
+        <h1 class="reveal long" data-spec="H1 · Inter Tight 800 · fluid">OnlineCheckWriter<span>.</span></h1>
+        <p class="case__lede reveal">A B2B payments platform used by <em>900,000+ businesses</em> — redesigned from scattered tables into one clear flow.</p>
+        <dl class="case__meta reveal">
+          <div><dt>Role</dt><dd>Sole product designer — research to handoff</dd></div>
+          <div><dt>Company</dt><dd>Zil Money (US)</dd></div>
+          <div><dt>Platform</dt><dd>Web app · B2B fintech</dd></div>
+          <div><dt>Scope</dt><dd>UX research, IA, UI, design system</dd></div>
+          <div><dt>Status</dt><dd><a href="https://live.onlinecheckwriter.com/login" target="_blank" rel="noopener">Live ↗</a></dd></div>
+        </dl>
+        <div class="case__actions reveal"><a class="btn btn--brand" href="https://live.onlinecheckwriter.com/login" target="_blank" rel="noopener" data-magnetic>View live product ↗</a></div>
+      </section>
+
+      <figure class="frame cover reveal" data-spec="Cover">
+        <div class="frame__bar"><i></i><i></i><i></i><span class="frame__url">onlinecheckwriter.com</span></div>
+        <img src="assets/ocw-web/cover.webp" alt="Redesigned OnlineCheckWriter dashboard on a desktop screen" />
+      </figure>
+
+      <section class="block">
+        <div class="block__label reveal"><span class="eyebrow mono">01</span><b>Overview</b></div>
+        <div class="block__body">
+          <h2 class="reveal">Checks, ACH, wires and cards — <em>for US businesses.</em></h2>
+          <p class="reveal">OnlineCheckWriter helps businesses manage bank accounts, send and receive payments, and create and print checks digitally — with ACH, wire transfers, check mailing and bank integrations in one place.</p>
+          <div class="statrow reveal"><div><b>900K+</b><span>Business customers</span><small>From my research summary</small></div><div><b>$70B+</b><span>Processed in transactions</span></div><div><b>1</b><span>Designer — me, end to end</span></div></div>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block__label reveal"><span class="eyebrow mono">02</span><b>The challenge</b></div>
+        <div class="block__body">
+          <h2 class="reveal">Old, table-heavy, and <em>hard to pay with.</em></h2>
+          <p class="reveal">The old platform had clear pain points: <strong>outdated visuals</strong> with low user ratings, <strong>table-heavy layouts</strong> that made navigation hard, and <strong>payment workflows scattered</strong> across many pages. Drag the slider to see the change.</p>
+          
+          <div class="compare reveal" data-spec="Before / after · drag">
+            <img src="assets/ocw-web/dashboard.webp" alt="Redesign design" />
+            <img class="compare__before" src="assets/ocw-web/old-table.webp" alt="Old design" />
+            <span class="compare__tag compare__tag--b">Old</span><span class="compare__tag compare__tag--a">Redesign</span>
+            <span class="compare__line"></span><span class="compare__knob">⇆</span>
+            <input type="range" min="0" max="100" value="50" aria-label="Drag to compare before and after" />
+          </div>
+          <p class="quote reveal">Redefine the experience by blending familiar structure with a modern, calm interface.</p>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block__label reveal"><span class="eyebrow mono">03</span><b>Users</b></div>
+        <div class="block__body">
+          <h2 class="reveal">Two people I designed for, <em>every day.</em></h2>
+          
+          <div class="personas">
+            <article class="persona reveal">
+              <div class="persona__top"><span class="persona__avatar">M</span><div><h4>Michael</h4><span>42 · Small business owner (retail) · Texas</span></div></div>
+              <p>Runs a mid-sized retail business with many vendors and employees. Needs one reliable tool to pay people, track cash flow and stop doing checks, ACH and wires by hand.</p>
+              <div><span class="label">Goals</span><ul class="goals"><li>Pay vendors, staff and suppliers easily</li><li>Automate recurring payments</li><li>Keep records ready for tax</li></ul></div>
+              <div><span class="label">Pain points</span><ul class="pains"><li>Juggling payment methods separately</li><li>Manual check writing causes errors</li><li>Worried about fraud</li></ul></div>
+            </article>
+            <article class="persona reveal">
+              <div class="persona__top"><span class="persona__avatar">S</span><div><h4>Sarah Mitchell</h4><span>35 · Senior accountant · New York</span></div></div>
+              <p>Handles vendors, payroll and high-volume transactions for a mid-sized company. Responsible for accurate records, reconciling payments and cutting manual errors.</p>
+              <div><span class="label">Goals</span><ul class="goals"><li>Automate payroll and vendor payments</li><li>Real-time reconciliation</li><li>Less time on manual work</li></ul></div>
+              <div><span class="label">Pain points</span><ul class="pains"><li>Bulk payments are complex</li><li>Bank fees on wires and checks</li><li>Reconciling with accounting tools is slow</li></ul></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block__label reveal"><span class="eyebrow mono">04</span><b>Research</b></div>
+        <div class="block__body">
+          <h2 class="reveal">What the numbers <em>told me.</em></h2>
+          <p class="reveal">I combined a <strong>qualitative survey</strong> (how people found the product, which features they use, how easy setup was, what problems they hit) with <strong>product usage data</strong>. Four findings shaped the redesign:</p>
+          <div class="statrow reveal"><div><b>30%</b><span>of users dropped off in onboarding before linking a bank</span><small>→ clearer guidance & other verification options</small></div><div><b>5.2 min</b><span>average time to complete one payment</span><small>→ remove friction in the payment flow</small></div><div><b>70%</b><span>more clicks on “New check” than any other action</span><small>→ make the main action the hero</small></div><div><b>60%</b><span>of live-chat requests were about “Bank verification failed”</span><small>→ better error messages & help in context</small></div></div>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block__label reveal"><span class="eyebrow mono">05</span><b>Process</b></div>
+        <div class="block__body">
+          <h2 class="reveal">Deep dive, listen, <em>then iterate.</em></h2>
+          <div class="flow reveal"><span>Deep dive into every feature</span><i>→</i><span>Insights from customer support</span><i>→</i><span>Align with the CEO</span><i>→</i><span>Design & iterate</span><i>→</i><span>Refine with feedback</span></div>
+          <p class="reveal">Customer support showed me the real problems people kept asking about. The CEO — also one of the platform’s heaviest users — helped align the redesign with where the product was going. Then I designed, tested and refined in loops.</p>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block__label reveal"><span class="eyebrow mono">06</span><b>Information architecture</b></div>
+        <div class="block__body">
+          <h2 class="reveal">A map of <em>everything,</em> before any pixels.</h2>
+          <p class="reveal">The product had grown feature by feature. I mapped it into clear groups — bank accounts, wallet, payment module, cloud bank and cards — with a sidebar for everyday tools like payees, bills, invoices and payroll by credit card.</p>
+          <img class="big-img reveal" src="assets/ocw-web/ia.webp" alt="Information architecture diagram of OnlineCheckWriter" loading="lazy" data-spec="IA · from Behance research" />
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block__label reveal"><span class="eyebrow mono">07</span><b>Journey map</b></div>
+        <div class="block__body">
+          <h2 class="reveal">Where people felt <em>cautious — and why.</em></h2>
+          
+          <div class="table-scroll reveal"><table class="journey">
+            <thead><tr><th>Stage</th><th>What they do</th><th>Feeling</th><th>Opportunity</th></tr></thead>
+            <tbody>
+              <tr><td>Onboarding &amp; KYB</td><td>Business details, KYC documents, wait for approval</td><td><span class="feel">cautious</span><span class="feel">trusting</span></td><td>Faster automated approval, clearer document guidance</td></tr>
+              <tr><td>Connect bank</td><td>Plaid or manual entry, micro-deposit check</td><td><span class="feel">hopeful</span><span class="feel">secure</span></td><td>More supported banks, live connection status</td></tr>
+              <tr><td>Add payee</td><td>Business name, bank info, tax ID, tags</td><td><span class="feel">organized</span><span class="feel">in control</span></td><td>Bulk payee import, smarter verification</td></tr>
+              <tr><td>Verify ACH</td><td>Extra checks for high-value transfers, limits, approvals</td><td><span class="feel">secure</span><span class="feel">responsible</span></td><td>Real-time approval tracking, fraud alerts</td></tr>
+              <tr><td>Pay</td><td>Choose ACH, wire, check or eCheck, confirm, schedule</td><td><span class="feel">relieved</span><span class="feel">confident</span></td><td>Faster bulk payments, suggest the best method</td></tr>
+              <tr><td>Track &amp; reconcile</td><td>Sync with QuickBooks / Xero, filter history, reports</td><td><span class="feel">in control</span><span class="feel">data-driven</span></td><td>Smarter reconciliation, better search</td></tr>
+            </tbody>
+          </table></div>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block__label reveal"><span class="eyebrow mono">08</span><b>Design approach</b></div>
+        <div class="block__body">
+          <h2 class="reveal">Familiar structure, <em>modern feel.</em></h2>
+          <ol class="decisions"><li class="reveal"><div><h4>One side-view payment panel</h4><p>Banks, cards and wallets used to live in separate tables on different pages. I brought them into a single side panel, so paying from any source happens in one place.</p></div></li><li class="reveal"><div><h4>Pay and Receive, side by side</h4><p>A simple Pay / Receive switch with "Pay from → Pay as" selectors turns a long form into one readable sentence.</p></div></li><li class="reveal"><div><h4>Tradition meets modern</h4><p>Kept the structured grids and familiar workflows long-time users rely on, and added clean type, minimal icons and smooth motion for new users.</p></div></li><li class="reveal"><div><h4>A design system for a complex product</h4><p>Reusable components — selectors, buttons, tabs, inputs, shadows and light/dark colour themes — so every new feature looks and works the same.</p></div></li></ol>
+        </div>
+      </section>
+<div class="shots">
+        <figure class="shot reveal">
+          <div class="frame"><div class="frame__bar"><i></i><i></i><i></i><span class="frame__url">Payments · side panel</span></div><img src="assets/ocw-web/payments.webp" alt="Unified payment panel" loading="lazy" /></div>
+          <figcaption><b>Unified payment panel</b><span>Bank accounts, wallets and cards in one side view — pick a source and pay without leaving the page.</span></figcaption>
+        </figure>
+        <figure class="shot reveal">
+          <div class="frame"><div class="frame__bar"><i></i><i></i><i></i><span class="frame__url">Old · New check</span></div><img src="assets/ocw-web/old-check.webp" alt="Where we started" loading="lazy" /></div>
+          <figcaption><b>Where we started</b><span>The old "New check" screen — the most-used action, buried in a busy form. It became the hero of the new design.</span></figcaption>
+        </figure></div>
+
+      <section class="block">
+        <div class="block__label reveal"><span class="eyebrow mono">09</span><b>Design system</b></div>
+        <div class="block__body">
+          <h2 class="reveal">Built once, <em>used everywhere.</em></h2>
+          <p class="reveal">I created and maintained the whole design system myself — custom selectors for banks, wallets, cards and payees, button families for money actions (send, receive, transfer, recharge), tabs, progress steps, shadows and two colour themes.</p>
+          <div class="gal "><figure class="reveal"><img src="assets/ocw-web/ds-selector.webp" alt="OCW selectors — bank, wallet, card, payee" loading="lazy" /><figcaption>OCW selectors — bank, wallet, card, payee</figcaption></figure><figure class="reveal"><img src="assets/ocw-web/ds-components.webp" alt="Buttons, links, tabs and progress" loading="lazy" /><figcaption>Buttons, links, tabs and progress</figcaption></figure><figure class="reveal"><img src="assets/ocw-web/ds-colors.webp" alt="Light and dark colour themes" loading="lazy" /><figcaption>Light and dark colour themes</figcaption></figure></div>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block__label reveal"><span class="eyebrow mono">10</span><b>Prototype</b></div>
+        <div class="block__body">
+          <h2 class="reveal">Click through <em>the real flow.</em></h2>
+          <div class="embed reveal" data-src="https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Fproto%2FI01Uf9GDQhgb5behHpDFgq%2Focw%3Fpage-id%3D0%253A1%26node-id%3D111-228%26starting-point-node-id%3D111%253A228%26scaling%3Dscale-down-width%26mode%3Ddesign%26t%3DYUTrTJ2RkiSBykfu-1" data-spec="Live Figma prototype"><button class="embed__load" type="button"><b>▶ Open interactive prototype</b><span>OnlineCheckWriter web · loads from Figma</span></button></div>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block__label reveal"><span class="eyebrow mono">11</span><b>Marketing visuals</b></div>
+        <div class="block__body">
+          <h2 class="reveal">Explaining features <em>at a glance.</em></h2>
+          <p class="reveal">I also designed launch visuals for new features like paying payroll by credit card.</p>
+          <div class="gal "><figure class="reveal"><img src="assets/ocw-web/card-1.webp" alt="Pay by credit card" loading="lazy" /><figcaption>Pay by credit card</figcaption></figure><figure class="reveal"><img src="assets/ocw-web/card-2.webp" alt="The future of payroll processing" loading="lazy" /><figcaption>The future of payroll processing</figcaption></figure></div>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block__label reveal"><span class="eyebrow mono">12</span><b>Learnings</b></div>
+        <div class="block__body">
+          <h2 class="reveal">What this project <em>taught me.</em></h2>
+          <ol class="decisions"><li class="reveal"><div><h4>Onboarding is everything</h4><p>People need clear guidance to finish verification — or they leave before they ever pay.</p></div></li><li class="reveal"><div><h4>Speed matters</h4><p>Every extra step in a payment flow costs time and trust.</p></div></li><li class="reveal"><div><h4>Errors must be proactive</h4><p>Better messages in the right place cut frustration and support tickets.</p></div></li><li class="reveal"><div><h4>Data sharpens design</h4><p>Click and usage data showed what to make the hero.</p></div></li><li class="reveal"><div><h4>A design system scales a team of one</h4><p>Owning the system kept a big, complex product consistent.</p></div></li></ol>
+        </div>
+      </section>
+
+      <a class="next" href="ocw-app.html" data-cursor="Next">
+        <span class="eyebrow mono">Next case study</span>
+        <b>OCW Mobile App <i>→</i></b>
+      </a>
+      <div class="more">
+        <span class="eyebrow mono">More projects</span>
+        <div class="more__grid">
+          <a href="zilbank-app.html"><img src="assets/zilbank-app/cover.webp" alt="" loading="lazy" />Zilbank App<span>Zil Money · Mobile</span></a>
+          <a href="zilbank-web.html"><img src="assets/zilbank-web/cover.webp" alt="" loading="lazy" />Zilbank.com<span>Zil Money · Web</span></a>
+          <a href="banker-data.html"><img src="assets/banker-data/cover.webp" alt="" loading="lazy" />Banker Data<span>Dashboard · Data</span></a>
+          <a href="revoluce.html"><img src="assets/revoluce/cover.webp" alt="" loading="lazy" />Revoluce<span>Branding · Logo</span></a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <span class="mono">© <span id="year"></span> Yahya E — Designed in Figma, built by hand with HTML/CSS/JS.</span>
+    <span class="mono footer__hint">Press <kbd>I</kbd> to inspect · <kbd>T</kbd> theme · <kbd>Ctrl K</kbd> menu</span>
+  </footer>
+  <div class="cmd" id="cmd" role="dialog" aria-modal="true" aria-label="Quick menu" hidden>
+    <div class="cmd__panel"><input class="cmd__input" id="cmdInput" placeholder="Jump to…" autocomplete="off" /><ul class="cmd__list" id="cmdList"></ul></div>
+  </div>
+  <div class="toast mono" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js?v=4"></script>
+</body>
+</html>

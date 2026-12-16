@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Oathur — Case study · Yahya E</title>
+  <meta name="description" content="Oathur: a platform to design, issue and verify tamper-proof official documents with QR codes. Designed and built end to end by Yahya E." />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Yahya E" />
+  <meta property="og:title" content="Oathur — Case study · Yahya E" />
+  <meta property="og:description" content="Oathur: a platform to design, issue and verify tamper-proof official documents with QR codes. Designed and built end to end by Yahya E." />
+  <meta property="og:image" content="assets/og/oathur.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,100..900;1,300..600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=5" />
+</head>
+<body>
+  <div class="cursor" aria-hidden="true"><span class="cursor__label">View</span></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="grid-overlay" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+
+  <header class="nav" data-spec="Nav · sticky · blur(14px)">
+    <a href="index.html" class="brand" aria-label="Yahya E, home">
+      <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="1" y="1" width="38" height="38" rx="11" fill="currentColor"/><path d="M11 11l7 10v8M25 11l-7 10" stroke="var(--paper)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="29.5" cy="27.5" r="3" fill="var(--accent)"/></svg>
+      <span class="brand__name">Yahya E</span>
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="index.html#work" class="is-active">Work</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#experience">Experience</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <div class="nav__tools">
+      <button class="chip" id="inspectBtn" aria-pressed="false" title="Toggle inspect mode (I)"><span class="chip__dot"></span>Inspect</button>
+      <button class="icon-btn" id="themeBtn" aria-label="Toggle dark mode" title="Toggle theme (T)"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9A7 7 0 0 1 12 3z" fill="currentColor"/></svg></button>
+      <button class="icon-btn" id="cmdBtn" aria-label="Open quick menu" title="Quick menu (Ctrl K)"><kbd>⌘K</kbd></button>
+    </div>
+  </header>
+
+  <main class="case case--oathur">
+    <div class="case__wrap">
+      <a class="back" href="index.html#work">← All work</a>
+
+      <section class="case__hero">
+        <span class="eyebrow mono reveal">Case study · Personal product · 2026</span>
+        <h1 class="reveal" data-spec="H1 · Inter Tight 800 · 15vw">Oathur<span>.</span></h1>
+        <p class="case__lede reveal">Official documents anyone can <em>trust in five seconds</em> — with one scan.</p>
+        <dl class="case__meta reveal">
+          <div><dt>Role</dt><dd>Founder — product, brand, UX/UI &amp; front end</dd></div>
+          <div><dt>Type</dt><dd>B2B SaaS · Web</dd></div>
+          <div><dt>Surfaces</dt><dd>Website, issuer app, admin panel, public verify portal</dd></div>
+          <div><dt>Built with</dt><dd>React 19, TypeScript, Vite, Motion, Vercel</dd></div>
+          <div><dt>Status</dt><dd><a href="https://oathur.com" target="_blank" rel="noopener">Live · oathur.com ↗</a></dd></div>
+        </dl>
+        <div class="case__actions reveal">
+          <a class="btn btn--brand" href="https://oathur.com" target="_blank" rel="noopener" data-magnetic>Visit oathur.com ↗</a>
+          <a class="btn btn--ghost" href="https://oathur.com/verify" target="_blank" rel="noopener" data-magnetic>Try verifying a document ↗</a>
+        </div>
+      </section>
+
+      <figure class="frame cover reveal" data-spec="Cover · live site capture">
+        <div class="frame__bar"><i></i><i></i><i></i><span class="frame__url">oathur.com</span></div>
+        <img src="assets/oathur/hero.webp" alt="Oathur landing page with a tilted official certificate as the hero visual" />
+      </figure>
+
+      <section class="block">
+        <div class="block__label reveal"><span class="eyebrow mono">01</span><b>The problem</b></div>
+        <div class="block__body">
+          <h2 class="reveal">A PDF is easy to edit and <em>hard to check.</em></h2>
+          <p class="reveal">Companies, colleges and institutions still send experience letters, offer letters, NOCs and certificates as plain PDFs. Anyone can change a name, a date or a salary in minutes.</p>
+          <p class="reveal">The person checking the document — a recruiter, a background-check team, a university — has to email or call the issuer to confirm. It's slow, so most of the time <strong>nobody checks at all</strong>, and fake documents get through.</p>
+          <p class="quote reveal">The fraud isn't just illegal — it's invisible until it's too late.</p>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block__label reveal"><span class="eyebrow mono">02</span><b>Who it's for</b></div>
+        <div class="block__body">
+          <h2 class="reveal">Three people, <em>one document.</em></h2>
+          <div class="cards">
+            <article class="reveal"><span class="mono">Issuer</span><h4>HR &amp; admins</h4><p>Design branded templates once, then issue documents one by one or in bulk.</p></article>
+            <article class="reveal"><span class="mono">Recipient</span><h4>Employees &amp; students</h4><p>Get a document that proves itself — no more "please confirm" emails.</p></article>
+            <article class="reveal"><span class="mono">Verifier</span><h4>Recruiters &amp; checkers</h4><p>Scan a QR or type an ID. No account, no sign-up, an answer in seconds.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block__label reveal"><span class="eyebrow mono">03</span><b>My role</b></div>
+        <div class="block__body">
+          <h2 class="reveal">From a blank page to a <em>live product</em> — solo.</h2>
+          <p class="reveal">Oathur is my own product. I did the product strategy, naming and brand, the UX flows, the UI and design system, and I built the front end myself in React and TypeScript — the marketing site, the issuer app and a separate enterprise admin panel.</p>
+          <p class="reveal">I used an <strong>AI-driven design-to-code workflow</strong> to move fast: exploring layouts and copy with AI, then refining every screen by hand until it felt right.</p>
+          <div class="stackline reveal"><span>Product strategy</span><span>Brand &amp; logo</span><span>UX flows</span><span>UI &amp; design system</span><span>React + TypeScript</span><span>Motion design</span><span>SEO</span><span>Vercel deploy</span></div>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block__label reveal"><span class="eyebrow mono">04</span><b>How it works</b></div>
+        <div class="block__body">
+          <h2 class="reveal">Three steps from <em>issue to proof.</em></h2>
+          <div class="flow reveal"><span>Company sets up &amp; designs templates</span><i>→</i><span>HR issues a PDF with a secure QR</span><i>→</i><span>Anyone scans and verifies</span></div>
+        </div>
+      </section>
+
+      <div class="shots">
+        <figure class="shot reveal">
+          <div class="frame"><div class="frame__bar"><i></i><i></i><i></i><span class="frame__url">Template editor</span></div><img src="assets/oathur/editor.webp" alt="Oathur visual template editor with text, variable, QR code and signature blocks" loading="lazy" /></div>
+          <figcaption><b>Visual template editor</b><span>Drag in text, dynamic variables like {{recipient_name}}, a QR code and a signature. One template becomes thousands of documents — no code needed.</span></figcaption>
+        </figure>
+        <figure class="shot reveal">
+          <div class="frame"><div class="frame__bar"><i></i><i></i><i></i><span class="frame__url">oathur.com/verify</span></div><img src="assets/oathur/verify.webp" alt="Oathur public document verification page with a single ID field" loading="lazy" /></div>
+          <figcaption><b>Public verification portal</b><span>One field, one button. Built for a stranger who has never heard of Oathur — the result opens in the issuing company's own brand.</span></figcaption>
+        </figure>
+      </div>
+
+      <section class="block">
+        <div class="block__label reveal"><span class="eyebrow mono">05</span><b>Key decisions</b></div>
+        <div class="block__body">
+          <h2 class="reveal">What shaped <em>the design.</em></h2>
+          <ol class="decisions">
+            <li class="reveal"><div><h4>Verification needs zero learning</h4><p>The verifier is the most important user and the least motivated. No login, no sign-up, one input or one scan — and a clear Valid / Expired / Revoked answer.</p></div></li>
+            <li class="reveal"><div><h4>Trust is live, not printed</h4><p>Every document has a status that the issuer controls. A revoked letter fails verification even if the PDF still looks perfect.</p></div></li>
+            <li class="reveal"><div><h4>The product is the hero</h4><p>The landing page leads with a real certificate, not an abstract illustration — visitors understand the product before they read a word.</p></div></li>
+            <li class="reveal"><div><h4>A brand that feels official</h4><p>Sharp corners, a strict grid and a single violet accent with a "verified" badge in the logo — closer to a notary than a startup, because the product sells trust.</p></div></li>
+            <li class="reveal"><div><h4>Built for scale from day one</h4><p>Bulk issuance, a REST API and webhooks so HR systems can issue documents automatically and know when someone scans one.</p></div></li>
+          </ol>
+        </div>
+      </section>
+
+      <div class="shots shots--pair">
+        <figure class="shot reveal">
+          <div class="frame"><img src="assets/oathur/features.webp" alt="Oathur enterprise capabilities grid" loading="lazy" /></div>
+          <figcaption><b>Capabilities</b><span>Designer, QR verification, branding, document types, analytics and a public portal.</span></figcaption>
+        </figure>
+        <figure class="shot reveal">
+          <div class="frame"><img src="assets/oathur/api.webp" alt="Oathur developer API section with code sample" loading="lazy" /></div>
+          <figcaption><b>Developer first</b><span>Issue from any ATS or HRMS through the API; webhooks fire on every scan.</span></figcaption>
+        </figure>
+        <figure class="shot reveal">
+          <div class="frame"><img src="assets/oathur/problem.webp" alt="Oathur problem section on document fraud" loading="lazy" /></div>
+          <figcaption><b>Telling the problem</b><span>A dark, quiet section that makes the cost of fake documents feel real.</span></figcaption>
+        </figure>
+        <figure class="shot reveal">
+          <div class="frame"><img src="assets/oathur/how.webp" alt="Oathur three-step how it works section" loading="lazy" /></div>
+          <figcaption><b>How it works</b><span>The whole product explained in three steps.</span></figcaption>
+        </figure>
+      </div>
+
+      <section class="block">
+        <div class="block__label reveal"><span class="eyebrow mono">06</span><b>Outcome</b></div>
+        <div class="block__body">
+          <h2 class="reveal">Live, and <em>ready to issue.</em></h2>
+          <p class="reveal">Oathur runs at <a href="https://oathur.com" target="_blank" rel="noopener"><strong>oathur.com</strong></a> with the issuer app at <a href="https://app.oathur.com" target="_blank" rel="noopener"><strong>app.oathur.com</strong></a>, a public verification portal, an enterprise admin panel and three pricing plans.</p>
+          <p class="reveal">The biggest lesson: when you design for trust, <strong>the person you never meet matters most</strong>. Every screen was judged by one question — would a busy recruiter believe this in five seconds?</p>
+        </div>
+      </section>
+
+      <a class="next" href="ogotit.html" data-cursor="Next">
+        <span class="eyebrow mono">Next case study</span>
+        <b>Ogotit <i>→</i></b>
+      </a>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <span class="mono">© <span id="year"></span> Yahya E — Designed in Figma, built by hand with HTML/CSS/JS.</span>
+    <span class="mono footer__hint">Press <kbd>I</kbd> to inspect · <kbd>T</kbd> theme · <kbd>Ctrl K</kbd> menu</span>
+  </footer>
+
+  <div class="cmd" id="cmd" role="dialog" aria-modal="true" aria-label="Quick menu" hidden>
+    <div class="cmd__panel"><input class="cmd__input" id="cmdInput" placeholder="Jump to…" autocomplete="off" /><ul class="cmd__list" id="cmdList"></ul></div>
+  </div>
+  <div class="toast mono" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js?v=4"></script>
+</body>
+</html>
